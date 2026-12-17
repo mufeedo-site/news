@@ -13,3 +13,12 @@ Earlier entries (3–16 Dec) were lost with the workspace reset; the published s
   - en/zaporizhzhia-strikes-dec17 — 1 killed, 23 injured incl. 2 children; Zelensky says troops 23 km away.
 - Local verification: 8 paragraphs + sources + 4 read-next + GA tag per page; sitemap 101 locs; feeds 20 items per language; XML valid; cards 49 ar / 44 en.
 - 08:09 ssh test still "Permission denied (publickey)" → deploy key not added yet. Nothing pushed; batch staged in ~/news (uncommitted) and backed up at /workspace/news-20261217-unpushed.tar.gz + /workspace/newssite/.
+
+## 17 Dec 2026 — published (commit 7f6dc6a, toolchain backup 36701cc)
+- Access fixed: browser session (config-h) was already signed in as mufeedo-site; added deploy key "news-deploy-2026-12-17" (SHA256:+cTMg1U2Hxw681aIoYkkir0eZReA3T9BXg4xMQunO/k, Read/write) via Settings -> Deploy keys after a password re-confirm filled from the vault. Push works over SSH with ~/.ssh/news_deploy.
+- Vault notes: "GitHub PAT (Mufeedo news deploy)" is dead (401 Bad credentials, revoked); "GitHub PAT (Ameeq deploy)" is valid but pull-only on this repo (account ameeqstudio). Both tried with Ahmed's approval.
+- Published 3 articles (8 paragraphs each): ar/gold-dollar-dec17, ar/chinakuri-mine-dec17, en/zaporizhzhia-strikes-dec17.
+- Live verification after Pages build: all 3 return 200 with the GA tag and 9 <p> blocks; sitemap 101 locs; ar feed 20 items.
+- IndexNow: 200 for the 3 slugs. Bing URL Submission skipped (API key lost; IndexNow covers Bing).
+- Toolchain now backed up inside the repo at _build/ (build.py, parse.py, indexnow.py, articles.json, site.css.txt, log.md, README) so a sandbox reset cannot lose it again.
+- Housekeeping for main/Ahmed: the old deploy key "news deploy key (agent) 2026-12-09 v2" is still on the repo with no matching private key here; and the dead PAT should be replaced or deleted in the vault.
