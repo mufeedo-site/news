@@ -22,3 +22,9 @@ Earlier entries (3–16 Dec) were lost with the workspace reset; the published s
 - IndexNow: 200 for the 3 slugs. Bing URL Submission skipped (API key lost; IndexNow covers Bing).
 - Toolchain now backed up inside the repo at _build/ (build.py, parse.py, indexnow.py, articles.json, site.css.txt, log.md, README) so a sandbox reset cannot lose it again.
 - Housekeeping for main/Ahmed: the old deploy key "news deploy key (agent) 2026-12-09 v2" is still on the repo with no matching private key here; and the dead PAT should be replaced or deleted in the vault.
+
+## 17 Dec 2026, 11:32 — Request Indexing test after 24h: still failing
+- Property https://mufeedo-site.github.io/, URL inspected: /news/ar/gold-dollar-dec17.html (unknown to Google, no sitemap, no referring page — same as yesterday).
+- Live test: still fine ("عنوان URL متاح لمحرّك Google").
+- Request Indexing: clicked once (first attempt since 16 Dec 11:25, i.e. after 24h with no attempts). Result: "واجهتنا مشكلة في إرسال طلب الفهرسة الذي أرسلته. يُرجى إعادة المحاولة لاحقًا." — a send failure, not the earlier quota wording and not a success.
+- Conclusion: the block is still there after 24h of quiet. No more attempts today. The plan stays: footer links + IndexNow + Bing-free discovery; Google is fetching pages fine (live test passes) but never learns about new URLs.
