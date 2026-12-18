@@ -28,3 +28,10 @@ Earlier entries (3–16 Dec) were lost with the workspace reset; the published s
 - Live test: still fine ("عنوان URL متاح لمحرّك Google").
 - Request Indexing: clicked once (first attempt since 16 Dec 11:25, i.e. after 24h with no attempts). Result: "واجهتنا مشكلة في إرسال طلب الفهرسة الذي أرسلته. يُرجى إعادة المحاولة لاحقًا." — a send failure, not the earlier quota wording and not a success.
 - Conclusion: the block is still there after 24h of quiet. No more attempts today. The plan stays: footer links + IndexNow + Bing-free discovery; Google is fetching pages fine (live test passes) but never learns about new URLs.
+
+## 18 Dec 2026 — daily run
+- Published 3 (commit a0377af): ar/gold-dollar-dec18 (+25 EGP on 21k to 5,845 sell / 5,805 buy; USD 54.10/54.20 unchanged; CBE held rates at 20/21/20.5 on 17 Dec; spot -0.3% to 3,682.86 heading for a second weekly fall; parity 5,605 vs market 5,845 = +240, 4.3%), ar/chinakuri-mine-dec18 (toll 33, 15 more bodies located, ~29 still trapped 80+ hours), en/hormuz-tankers-dec18 (IRGC says four tankers hit mines in the Strait of Hormuz).
+- Live verification: 3/3 return 200 with the GA tag and 9 <p> blocks; sitemap 104 locs; cards 51 ar / 45 en; XML valid.
+- IndexNow: 200 for the 3 slugs. Bing URL Submission still skipped (no key; IndexNow covers Bing).
+- GSC Pages report: **12 indexed, 6 not indexed** (report data dated 14 Dec) — up from 3 indexed / 1 not indexed on 16 Dec. So Google is picking pages up now, most likely from the footer links plus IndexNow/Bing submissions. Sitemaps still show "تعذّر الجلب".
+- GA4 (first real numbers, last 7 days): 5 active users, 5 views, 18 events. Property started 16 Dec, and at least some of those are my own test visits from the cloud browser.
