@@ -41,3 +41,12 @@ Earlier entries (3–16 Dec) were lost with the workspace reset; the published s
 - Live: 3/3 200 with GA tag and 9 <p> blocks; sitemap 107 locs; XML valid. IndexNow 200 for the 3 slugs.
 - GSC Pages: still 12 indexed / 6 not indexed (report data still dated 14 Dec, so no movement to read yet).
 - GA4 last 7 days: 18 active users, 18 views, 67 events (up from 5/5/18 on 18 Dec; part of that is my own cloud-browser visits). Per-day figures need the date picker, which is currently blocked behind a GA4 email-preferences modal — worth clearing next run.
+
+## 19 Dec 2026, 17:15 — news section set to noindex for the AdSense review
+- Reason (main, 19 Dec): Ahmed is applying to AdSense with the tools site; a 107-page templated news section invites "low-value/auto-generated" rejections. Temporary, not a deletion: content stays, pages leave the search results.
+- build.py head() now emits `<meta name="robots" content="noindex, follow">` for every generated page (was index,follow,max-image-preview:large). All 107 pages rebuilt with it; the 6 static pages (about/contact/privacy in ar+en), 404.html and the /news/ redirect stub patched by hand.
+- sitemap.xml and sitemap-test.xml deleted from the repo (now 404); /news/robots.txt reduced to `User-agent: * / Allow: /` with no Sitemap line. The host-root robots.txt (tools site) already lists only the tools sitemap.
+- build.py no longer writes sitemap.xml (sitemap() kept but disabled). Daily run updated: verify noindex + GA tag on new pages, no IndexNow while noindexed.
+- Commits: 75aebe5 (meta + sitemap/robots removal), a7372e1 (404 + stub), 8acda9b (404 fix).
+- Live verification at 17:14: ar/index.html, en/index.html and ar/gold-dollar-dec19.html all serve `content="noindex, follow"`; /news/sitemap.xml and /news/sitemap-test.xml return 404; /news/robots.txt has no Sitemap line; the /news/ stub carries noindex.
+- Traffic cost at the time of the change: GSC showed 0 clicks and 12 impressions over 28 days for the property, 12 pages indexed, and GA4 had 18 users over 7 days including my own test visits — so hiding the section costs essentially nothing today.

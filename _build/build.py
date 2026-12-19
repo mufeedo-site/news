@@ -26,7 +26,7 @@ def head(lang,title,desc,url,typ,twin_slug=None,og=None):
         alt=f'<link rel="alternate" hreflang="{oth}" href="{BASE}/{oth}/index.html"><link rel="alternate" hreflang="{lang}" href="{url}">'
     return (f'<!doctype html><html lang="{lang}" dir="{t["dir"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
       f'<title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">{alt}'
-      f'<meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="{typ}">'
+      f'<meta name="robots" content="noindex, follow"><meta property="og:type" content="{typ}">'
       f'<meta property="og:title" content="{E(og)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">'
       f'<meta property="og:site_name" content="{t["site"]}"><meta property="og:locale" content="{t["locale"]}"><meta name="twitter:card" content="summary">'
       f'<link rel="alternate" type="application/rss+xml" href="{BASE}/{lang}/feed.xml"><meta name="theme-color" content="#12303a">'
@@ -110,7 +110,7 @@ def main(new_slugs=None):
         la=[a for a in arts if a['lang']==lang]
         open(f'{REPO}/{lang}/index.html','w',encoding='utf-8').write(index_page(lang,la)); written.append(f'{REPO}/{lang}/index.html')
         open(f'{REPO}/{lang}/feed.xml','w',encoding='utf-8').write(feed(lang,la)); written.append(f'{REPO}/{lang}/feed.xml')
-    open(f'{REPO}/sitemap.xml','w',encoding='utf-8').write(sitemap(arts,today)); written.append(f'{REPO}/sitemap.xml')
+    # sitemap.xml disabled 19 Dec 2026 while the news section is noindexed for the AdSense review
     print('\n'.join(written))
 if __name__=='__main__':
     import sys
