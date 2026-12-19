@@ -35,3 +35,9 @@ Earlier entries (3–16 Dec) were lost with the workspace reset; the published s
 - IndexNow: 200 for the 3 slugs. Bing URL Submission still skipped (no key; IndexNow covers Bing).
 - GSC Pages report: **12 indexed, 6 not indexed** (report data dated 14 Dec) — up from 3 indexed / 1 not indexed on 16 Dec. So Google is picking pages up now, most likely from the footer links plus IndexNow/Bing submissions. Sitemaps still show "تعذّر الجلب".
 - GA4 (first real numbers, last 7 days): 5 active users, 5 views, 18 events. Property started 16 Dec, and at least some of those are my own test visits from the cloud browser.
+
+## 19 Dec 2026 — daily run
+- Published 3 (commit 2549cd6): ar/gold-dollar-dec19 (21k -35 to 5,810 sell / 5,770 buy; USD 54.10/54.20 unchanged for a third day; spot closed the week at $3,657.88, -2.16%, low $3,613.99; parity 5,568 vs market 5,810 = +242, 4.4%), ar/hormuz-oil-dec19 (Brent $90.01, +6% week, WTI $81.25 +5%, 8 tankers hit Thursday per maritime sources, JPMorgan says regional exports at 110% of pre-war), en/chinakuri-mine-dec19 (toll 42, ~19 missing, day 7, 12-hour halt for a ventilation fan fault).
+- Live: 3/3 200 with GA tag and 9 <p> blocks; sitemap 107 locs; XML valid. IndexNow 200 for the 3 slugs.
+- GSC Pages: still 12 indexed / 6 not indexed (report data still dated 14 Dec, so no movement to read yet).
+- GA4 last 7 days: 18 active users, 18 views, 67 events (up from 5/5/18 on 18 Dec; part of that is my own cloud-browser visits). Per-day figures need the date picker, which is currently blocked behind a GA4 email-preferences modal — worth clearing next run.
