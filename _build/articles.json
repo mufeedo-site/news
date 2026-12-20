@@ -1,10 +1,88 @@
 [
  {
+  "date_iso": "2026-12-20",
+  "pub_iso": "2026-12-20T07:30:00+02:00",
+  "mod_iso": "2026-12-20T07:30:00+02:00",
+  "twin": null,
+  "rank": 0,
+  "slug": "gold-dollar-dec20",
+  "lang": "ar",
+  "cat": "أسعار الذهب",
+  "title": "الذهب يهبط 10 جنيهات للعيار 21 إلى 5800 والدولار يثبت عند 54.10 لليوم الرابع",
+  "desc": "هبط سعر الذهب في مصر في تعاملات الأحد 20 ديسمبر 2026 نحو 10 جنيهات، ليصل عيار 21 إلى 5800 جنيه للبيع و5760 جنيهًا للشراء، بحسب جدول «مصراوي»، مع ثبات الدولار عند 54.10 جنيهًا للشراء لليوم الرابع على التوالي.",
+  "date_display": "20 ديسمبر 2026",
+  "paras": [
+   "هبط سعر الذهب في مصر في تعاملات الأحد 20 ديسمبر 2026 نحو 10 جنيهات في الجرام، ليصل عيار 21 إلى 5800 جنيه للبيع و5760 جنيهًا للشراء، بحسب جدول «مصراوي» المحدَّث في السابعة و28 دقيقة صباحًا.",
+   "وسجل عيار 24 نحو 6630 جنيهًا للبيع و6585 جنيهًا للشراء بتراجع 10 جنيهات، وعيار 18 نحو 4970 جنيهًا للبيع و4935 جنيهًا للشراء بتراجع 10 جنيهات، وعيار 14 نحو 3865 جنيهًا للبيع و3840 جنيهًا للشراء، وعيار 10 نحو 2765 جنيهًا للبيع و2745 جنيهًا للشراء دون تغيير. وتراجع الجنيه الذهب 80 جنيهًا إلى 46,400 جنيه للبيع و46,080 جنيهًا للشراء.",
+   "وفي سوق الصرف، ثبت الدولار في البنك الأهلي المصري عند 54.10 جنيهًا للشراء و54.20 جنيهًا للبيع لليوم الرابع على التوالي، بحسب قناة «صدى البلد». وبهذا يبدأ الجنيه أسبوعه عند نفس مستوى إغلاق الخميس، بعد أن فقد 15 قرشًا خلال الأسبوع الماضي كله.",
+   "الهدوء في السعر المحلي يعكس سوقًا تنتظر: البورصات العالمية مغلقة في عطلة نهاية الأسبوع، فآخر سعر مرجعي للأونصة هو إغلاق الجمعة عند 3657.88 دولارًا، بانخفاض 2.16% خلال الأسبوع الماضي وأدنى مستوى أسبوعي عند 3613.99 دولارًا، بحسب بيانات «جولد برايس».",
+   "والعامل الحاكم في الأسبوع المقبل هو توقعات الفائدة الأميركية: الرهان على رفع في يناير بلغ 84% بحسب أداة FedWatch، بعد تصريحات لمسؤولي الاحتياطي الفيدرالي أشارت إلى استمرار الحاجة لكبح التضخم. وبيانات التضخم (PCE) المتوقعة الأسبوع المقبل هي الاختبار الأهم، لأنها تحدد ما إذا كان الرفع قادمًا أم لا.",
+   "وفي المقابل، أي تصعيد جديد في مضيق هرمز قد يعيد الطلب على الذهب كملاذ آمن. الأسبوع الماضي شهد ضرب 8 ناقلات على الأقل في يوم واحد، وارتفع برنت أكثر من 6%، وهي عوامل تدفع عادة إلى شراء المعدن، لكنها حتى الآن لم تكف لتغليب كفة الصعود على ضغط العوائد.",
+   "وبحساب سعر الجرام عيار 21 من الأونصة عند 3657.88 دولارًا وسعر صرف 54.10 جنيهًا، يكون السعر النظري نحو 5568 جنيهًا قبل المصنعية، أي أن السوق يتداول أعلى منه بنحو 232 جنيهًا، أو 4.2%. والحساب تقديري (3657.88 × 54.10 ÷ 31.1035 × 0.875) ومن إعدادنا وليس سعرًا رسميًا.",
+   "والأسعار المعلنة لا تشمل المصنعية التي تتراوح بين 100 و150 جنيهًا في الجرام وتختلف من تاجر لآخر، لذا يُستحسن تأكيد السعر النهائي مع المحل قبل أي معاملة، خصوصًا مع بداية أسبوع يتوقع فيه المتعاملون تحركًا أكبر."
+  ],
+  "sources": [
+   [
+    "مصراوي (أسعار الذهب)",
+    "https://www.masrawy.com/gold"
+   ],
+   [
+    "صدى البلد (الدولار)",
+    "https://elbaladtv.net/currency"
+   ],
+   [
+    "Goldprice.dev (إغلاق الجمعة)",
+    "https://goldprice.dev/blog/gold-weekly-2026-12-18"
+   ],
+   [
+    "CNBC (توقعات الفائدة وبيانات PCE)",
+    "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html"
+   ]
+  ]
+ },
+ {
+  "date_iso": "2026-12-20",
+  "pub_iso": "2026-12-20T07:30:00+02:00",
+  "mod_iso": "2026-12-20T07:30:00+02:00",
+  "twin": null,
+  "rank": 1,
+  "slug": "chinakuri-mine-dec20",
+  "lang": "ar",
+  "cat": "عالمي",
+  "title": "منجم تشيناكوري: انتشال 35 جثة في اليوم الثامن و7 عمال ما زالوا مفقودين والشرطة تبحث عن مدير الشركة",
+  "desc": "انتشلت فرق الإنقاذ 35 جثة من منجم تشيناكوري رقم 3 في ولاية البنغال الغربية حتى صباح الأحد 20 ديسمبر 2026، مع بقاء 7 عمال مفقودين في اليوم الثامن، ووصول فرق الإنقاذ إلى أعمق نقطة في المنجم، والشرطة تبحث عن مدير الشركة ومسؤول عن توريد العمال.",
+  "date_display": "20 ديسمبر 2026",
+  "paras": [
+   "انتشلت فرق الإنقاذ 35 جثة من منجم تشيناكوري رقم 3 للفحم في منطقة أسانسول بولاية البنغال الغربية الهندية حتى صباح الأحد 20 ديسمبر 2026، بعد انتشال جثة إضافية واحدة، بحسب النشرة الرسمية لشركة «إيسترن كولفيلدز» المالكة للمنجم.",
+   "وقالت «إيكونوميك تايمز» و«إنديا توداي» إن 7 عمال ما زالوا مفقودين، وإن الحصيلة النهائية المتوقعة 42 قتيلًا: 35 انتُشلت جثثهم و7 ما زالوا تحت الأرض. وكانت الفرق قد وصلت صباح الأحد إلى أعمق نقطة في المنجم للمرة الأولى منذ الانفجار الذي وقع صباح الأحد 13 ديسمبر.",
+   "ويعمل تحت الأرض ثلاث فرق إنقاذ من خدمات إنقاذ المناجم والجيش الهندي وقوة الاستجابة الوطنية للكوارث، مع ثلاث فرق أخرى في وضع الاستعداد، بحسب النشرة الرسمية. وأعاقت المياه المتجمعة والغازات السامة والبنية التحتية المتضررة العمل لثمانية أيام.",
+   "وفي تطور قانوني، قال رئيس وزراء الولاية سوفيندو أدهيكاري إن الشرطة ألقت القبض على المدير الإداري السابق للشركة، أبواده ثاكور، وإنها تبحث عن المدير الحالي ألوك أجاروال، وإنها احتجزت أحد أقاربه بالتعاون مع شرطة ولاية أوديشا للاشتباه في مساعدته على الهروب.",
+   "وأضاف أدهيكاري أن الأولوية الثانية هي القبض على مقاول توريد العمال واجد علي، لمعرفة ما لديه من معلومات عن أعداد العاملين داخل المنجم لحظة الانفجار. وكانت الشرطة قد سجلت قضية جنائية ضد سبعة أشخاص، ثم صدر أمر من المحكمة ضد ثلاثة آخرين.",
+   "وقالت السلطات إن الانفجار وقع على الأرجح بسبب تراكم غاز الميثان، وإن التحقيق جارٍ لتحديد ما إذا كانت إجراءات السلامة والتهوية قد تم تجاهلها قبل الحادث، وسط تقارير عن شكاوى سابقة من سوء التهوية داخل منجم يعمل منذ عقود.",
+   "ووجهت حكومة الولاية انتقادات لشركة «إيسترن كولفيلدز» الحكومية بسبب سجلات الورديات، إذ تقول عائلات الضحايا إن الكشوف لا تطابق أسماء من كانوا داخل المنجم، وهو ما جعل تحديد عدد المفقودين صعبًا في الأيام الأولى.",
+   "ويعيد الحادث، وهو الأسوأ في مناجم الفحم الهندية منذ سنوات، ملف سلامة العمال إلى الواجهة في بلد يعتمد على الفحم في أكثر من 70% من توليد الكهرباء، ويعمل فيه مئات الآلاف في مناجم حكومية قديمة."
+  ],
+  "sources": [
+   [
+    "India Today",
+    "https://www.indiatoday.in/india/story/chinakuri-mine-blast-35-bodies-recovered-army-divers-tackle-flooding-3065168-2026-12-20"
+   ],
+   [
+    "Business Standard",
+    "https://www.business-standard.com/india-news/india-news-chinakuri-coal-mine-blast-35-bodies-recovered-bengal-cm-arrests-rescue-126122000212_1.html"
+   ],
+   [
+    "Economic Times",
+    "https://economictimes.indiatimes.com/news/india/chinakuri-coal-mine-blast-35-bodies-recovered-seven-still-missing-as-rescue-operation-enters-eighth-day/articleshow/136888893.cms"
+   ]
+  ]
+ },
+ {
   "date_iso": "2026-12-19",
   "pub_iso": "2026-12-19T07:30:00+02:00",
   "mod_iso": "2026-12-19T07:30:00+02:00",
   "twin": null,
-  "rank": 0,
+  "rank": 2,
   "slug": "gold-dollar-dec19",
   "lang": "ar",
   "cat": "أسعار الذهب",
@@ -45,7 +123,7 @@
   "pub_iso": "2026-12-19T07:30:00+02:00",
   "mod_iso": "2026-12-19T07:30:00+02:00",
   "twin": null,
-  "rank": 1,
+  "rank": 3,
   "slug": "hormuz-oil-dec19",
   "lang": "ar",
   "cat": "اقتصاد",
@@ -86,7 +164,7 @@
   "pub_iso": "2026-12-18T07:30:00+02:00",
   "mod_iso": "2026-12-18T07:30:00+02:00",
   "twin": null,
-  "rank": 2,
+  "rank": 4,
   "slug": "gold-dollar-dec18",
   "lang": "ar",
   "cat": "أسعار الذهب",
@@ -131,7 +209,7 @@
   "pub_iso": "2026-12-18T07:30:00+02:00",
   "mod_iso": "2026-12-18T07:30:00+02:00",
   "twin": null,
-  "rank": 3,
+  "rank": 5,
   "slug": "chinakuri-mine-dec18",
   "lang": "ar",
   "cat": "عالمي",
@@ -172,7 +250,7 @@
   "pub_iso": "2026-12-17T07:30:00+02:00",
   "mod_iso": "2026-12-17T07:30:00+02:00",
   "twin": null,
-  "rank": 4,
+  "rank": 6,
   "slug": "gold-dollar-dec17",
   "lang": "ar",
   "cat": "أسعار الذهب",
@@ -217,7 +295,7 @@
   "pub_iso": "2026-12-17T07:30:00+02:00",
   "mod_iso": "2026-12-17T07:30:00+02:00",
   "twin": null,
-  "rank": 5,
+  "rank": 7,
   "slug": "chinakuri-mine-dec17",
   "lang": "ar",
   "cat": "عالمي",
@@ -284,7 +362,7 @@
     "https://businessbearings.com/articles/gold-rallies-1-13-to-3-703-then-fades-near-3-727-after-hot-ppi"
    ]
   ],
-  "rank": 6
+  "rank": 8
  },
  {
   "slug": "kyiv-strike-dec16",
@@ -316,7 +394,7 @@
     "https://www.bbc.com/news/articles/c6y80m73jd1go"
    ]
   ],
-  "rank": 7
+  "rank": 9
  },
  {
   "slug": "gold-dollar-dec15",
@@ -354,7 +432,7 @@
     "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report"
    ]
   ],
-  "rank": 8
+  "rank": 10
  },
  {
   "slug": "g20-miami-dec15",
@@ -386,7 +464,7 @@
     "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
    ]
   ],
-  "rank": 9
+  "rank": 11
  },
  {
   "slug": "egp-dollar-dec14",
@@ -423,7 +501,7 @@
     "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
    ]
   ],
-  "rank": 10
+  "rank": 12
  },
  {
   "slug": "houthi-jeddah-dec14",
@@ -454,7 +532,7 @@
     "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
    ]
   ],
-  "rank": 11
+  "rank": 13
  },
  {
   "slug": "gold-egypt-dec13",
@@ -495,7 +573,7 @@
     "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
    ]
   ],
-  "rank": 12
+  "rank": 14
  },
  {
   "slug": "hormuz-mine-oil-dec13",
@@ -539,7 +617,7 @@
     "https://www.nile.eg/%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%b3%d8%b9%d9%8a%d8%b1-%d8%a7%d9%84%d8%aa%d9%84%d9%82%d8%a7%d8%a6%d9%89-%d9%84%d9%84%d9%85%d9%86%d8%aa%d8%ac%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d8%aa%d8%b1-3"
    ]
   ],
-  "rank": 13
+  "rank": 15
  },
  {
   "slug": "gold-egypt-dec12",
@@ -585,7 +663,7 @@
     "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
    ]
   ],
-  "rank": 14
+  "rank": 16
  },
  {
   "slug": "oil-drop-egypt-dec12",
@@ -630,7 +708,7 @@
     "https://www.almasryalyoum.com/news/details/4435689"
    ]
   ],
-  "rank": 15
+  "rank": 17
  },
  {
   "slug": "gold-egypt-dec11",
@@ -680,7 +758,7 @@
     "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms"
    ]
   ],
-  "rank": 16
+  "rank": 18
  },
  {
   "slug": "gold-egypt-dec10",
@@ -715,7 +793,7 @@
     "https://asharqbusiness.com/financial-markets/159878/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D9%88%D9%85-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/"
    ]
   ],
-  "rank": 17
+  "rank": 19
  },
  {
   "slug": "usd-egp-dec10",
@@ -746,7 +824,7 @@
     "https://www.altreeq.com/553129"
    ]
   ],
-  "rank": 18
+  "rank": 20
  },
  {
   "slug": "fuel-prices-dec10",
@@ -781,7 +859,7 @@
     "https://arabic.cnn.com/middle-east/article/2026/12/10/egypt-announces-an-adjustment-to-gasoline-and-gas-prices"
    ]
   ],
-  "rank": 19
+  "rank": 21
  },
  {
   "slug": "weather-schools-dec10",
@@ -812,7 +890,7 @@
     "https://www.almasryalyoum.com/news/details/4434085"
    ]
   ],
-  "rank": 20
+  "rank": 22
  },
  {
   "slug": "egy-league-dec10",
@@ -847,7 +925,7 @@
     "https://nabdmasr.news/7968/"
    ]
   ],
-  "rank": 21
+  "rank": 23
  },
  {
   "slug": "gold-egypt-dec9",
@@ -882,7 +960,7 @@
     "https://www.maspero.eg/economy/2026/12/09/1012566/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9--%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5940%D8%AC%D9%86%D9%8A%D9%87%D8%A7"
    ]
   ],
-  "rank": 22
+  "rank": 24
  },
  {
   "slug": "usd-egp-dec9",
@@ -912,7 +990,7 @@
     "https://www.youm7.com/story/2026/12/9/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AA%D8%AD%D8%AA-%D8%B3%D9%82%D9%81-%D8%A7%D9%84%D9%8055-%D8%AC%D9%86%D9%8A%D9%87%D8%A7%D9%8B-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1/7648154"
    ]
   ],
-  "rank": 23
+  "rank": 25
  },
  {
   "slug": "weather-egypt-dec9",
@@ -939,7 +1017,7 @@
     "https://www.youm7.com/story/2026/12/9/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/7647799"
    ]
   ],
-  "rank": 24
+  "rank": 26
  },
  {
   "slug": "egy-league-results-dec9",
@@ -969,7 +1047,7 @@
     "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%88%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83/7644688"
    ]
   ],
-  "rank": 25
+  "rank": 27
  },
  {
   "slug": "gold-egypt-dec8",
@@ -1008,7 +1086,7 @@
     "https://goldprice.org/gold-price-today/2026-12-07"
    ]
   ],
-  "rank": 26
+  "rank": 28
  },
  {
   "slug": "usd-egp-dec8",
@@ -1038,7 +1116,7 @@
     "https://www.almasryalyoum.com/news/details/4431833"
    ]
   ],
-  "rank": 27
+  "rank": 29
  },
  {
   "slug": "defence-council-dec8",
@@ -1068,7 +1146,7 @@
     "https://www.maspero.eg/egyptian-press/2026/12/08/1012184/%D8%B5%D8%AD%D8%A7%D9%81%D8%A9-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%89-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%89"
    ]
   ],
-  "rank": 28
+  "rank": 30
  },
  {
   "slug": "egy-league-round10-dec8",
@@ -1098,7 +1176,7 @@
     "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%88%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83/7644688"
    ]
   ],
-  "rank": 29
+  "rank": 31
  },
  {
   "slug": "gold-egypt-dec7",
@@ -1148,7 +1226,7 @@
     "https://goldprice.org/gold-price-today/2026-12-05"
    ]
   ],
-  "rank": 30
+  "rank": 32
  },
  {
   "slug": "usd-egp-dec7",
@@ -1186,7 +1264,7 @@
     "https://www.daily8.com/article/d8_6c37371ccdbbdaa0d982295fe763ea77fce94e081e97e490d0f1908313d3c8a7"
    ]
   ],
-  "rank": 31
+  "rank": 33
  },
  {
   "slug": "dangote-egypt-dec7",
@@ -1228,7 +1306,7 @@
     "https://africa.dailynewsegypt.com/dangote-group-egypt-investment/"
    ]
   ],
-  "rank": 32
+  "rank": 34
  },
  {
   "slug": "pl-results-dec7",
@@ -1266,7 +1344,7 @@
     "https://www.cbssports.com/soccer/premier-league/schedule/"
    ]
   ],
-  "rank": 33
+  "rank": 35
  },
  {
   "slug": "gold-egypt-dec6",
@@ -1316,7 +1394,7 @@
     "https://www.youm7.com/story/2026/12/6/%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D9%86%D8%AF-47200-%D8%AC%D9%86%D9%8A%D9%87%D9%8B%D8%A7/7644215"
    ]
   ],
-  "rank": 34
+  "rank": 36
  },
  {
   "slug": "usd-egp-dec6",
@@ -1354,7 +1432,7 @@
     "https://wak3masr.com/ar/news-details/178180/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D8%A8%D8%AF%D8%A1-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%88%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A-%D9%8A%D8%B3%D8%AC%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-178180-ar"
    ]
   ],
-  "rank": 35
+  "rank": 37
  },
  {
   "slug": "doha-forum-dec6",
@@ -1400,7 +1478,7 @@
     "https://www.alraimedia.com/article/10884922/"
    ]
   ],
-  "rank": 36
+  "rank": 38
  },
  {
   "slug": "pl-results-dec6",
@@ -1442,7 +1520,7 @@
     "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-14"
    ]
   ],
-  "rank": 37
+  "rank": 39
  },
  {
   "slug": "gold-egypt-dec5",
@@ -1484,7 +1562,7 @@
     "https://www.youm7.com/story/2026/12/5/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-5-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB/7643075"
    ]
   ],
-  "rank": 38
+  "rank": 40
  },
  {
   "slug": "usd-egp-dec5",
@@ -1518,7 +1596,7 @@
     "https://www.almasraf.news/currency-bank/usd/midbank/"
    ]
   ],
-  "rank": 39
+  "rank": 41
  },
  {
   "slug": "warraq-case-dec5",
@@ -1552,7 +1630,7 @@
     "https://www.almasryalyoum.com/news/details/4426485"
    ]
   ],
-  "rank": 40
+  "rank": 42
  },
  {
   "slug": "pl-mw14-dec5",
@@ -1590,7 +1668,7 @@
     "https://www.bbc.com/sport/football/articles/c63rg1ewplldo"
    ]
   ],
-  "rank": 41
+  "rank": 43
  },
  {
   "slug": "gold-egypt-dec4",
@@ -1628,7 +1706,7 @@
     "https://gramaty.app/prices"
    ]
   ],
-  "rank": 42
+  "rank": 44
  },
  {
   "slug": "usd-egp-dec4",
@@ -1666,7 +1744,7 @@
     "https://www.almasraf.news/currency-bank/usd/central-bank/"
    ]
   ],
-  "rank": 43
+  "rank": 45
  },
  {
   "slug": "fm-muscat-dec4",
@@ -1700,7 +1778,7 @@
     "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D8%AA%D9%88%D8%AC%D9%87-%D8%A5%D9%84%D9%89-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86/"
    ]
   ],
-  "rank": 44
+  "rank": 46
  },
  {
   "slug": "pl-mw14-dec4",
@@ -1734,7 +1812,7 @@
     "https://www.bbc.com/sport/football/live/cwx2e5vk53lxt"
    ]
   ],
-  "rank": 45
+  "rank": 47
  },
  {
   "slug": "gold-egypt-dec3",
@@ -1764,7 +1842,7 @@
     "https://www.elwatannews.com/news/details/8409026"
    ]
   ],
-  "rank": 46
+  "rank": 48
  },
  {
   "slug": "usd-egp-dec3",
@@ -1794,7 +1872,7 @@
     "https://www.mobtada.com/economy/1675318/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-3-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D8%B9%D8%B1%D9%81-%D8%A2%D8%AE%D8%B1-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB"
    ]
   ],
-  "rank": 47
+  "rank": 49
  },
  {
   "slug": "pl-results-dec3",
@@ -1824,7 +1902,7 @@
     "https://premierleague.com/en/news/4780539/what-we-learned-from-wednesdays-premier-league-matches"
    ]
   ],
-  "rank": 48
+  "rank": 50
  },
  {
   "slug": "gold-egypt-dec2",
@@ -1858,7 +1936,7 @@
     "https://www.klyoum.com/egypt-news/ar/62-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D8%B3%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7-2-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5755-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D9%84%D9%84%D8%A8%D9%8A%D8%B9"
    ]
   ],
-  "rank": 49
+  "rank": 51
  },
  {
   "slug": "hormuz-iran-dec2",
@@ -1888,7 +1966,7 @@
     "https://www.thenationalnews.com/news/mena/2026/12/02/live-iran-war-saudi-arabia-houthis/"
    ]
   ],
-  "rank": 50
+  "rank": 52
  },
  {
   "slug": "pl-midweek-dec2",
@@ -1918,7 +1996,7 @@
     "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live"
    ]
   ],
-  "rank": 51
+  "rank": 53
  },
  {
   "slug": "usd-egp-dec2",
@@ -1948,14 +2026,51 @@
     "https://www.nilefm.com/news/article/14291/exchange-rates-us-dollar-euro-and-british-pound-today-on-2-december-2026"
    ]
   ],
-  "rank": 52
+  "rank": 54
+ },
+ {
+  "date_iso": "2026-12-20",
+  "pub_iso": "2026-12-20T07:30:00+02:00",
+  "mod_iso": "2026-12-20T07:30:00+02:00",
+  "twin": null,
+  "rank": 0,
+  "slug": "hormuz-week-ahead-dec20",
+  "lang": "en",
+  "cat": "World",
+  "title": "Oil posts 5.5% weekly gain as Iran escalates Hormuz attacks and supply tightens",
+  "desc": "Brent closed the week near $90 a barrel with a gain of about 5.5% after Iran hit at least eight tankers in 24 hours, while the IEA put November global oil supply 2.3 million barrels a day lower, reversing almost all of October's recovery.",
+  "date_display": "20 December 2026",
+  "paras": [
+   "Oil prices posted a weekly gain of more than 5 per cent, with Brent up about 5.5 per cent, after Iran escalated attacks on commercial vessels in the Strait of Hormuz and fresh data showed global supply tightening.",
+   "Brent settled at $90.01 a barrel on Friday, up 0.4 per cent on the day, while US West Texas Intermediate ended at $81.25, down 0.3 per cent but up more than 5 per cent for the week, according to The Business Times and The National.",
+   "Iran struck at least eight oil tankers in 24 hours on Thursday, the highest single-day count since the conflict began in February, with six of the eight carrying crude, maritime security sources said. The Revolutionary Guards described the incidents as mines rather than missile strikes.",
+   "The attacks reversed part of the mid-week slump that had pushed Brent to a four-month low of $82.61 on oversupply worries. The benchmark remains well below its 2022 peak settlement of $118.03 a barrel.",
+   "Supply data added to the move: global oil supply fell by 2.3 million barrels a day in November, reversing nearly all of October's recovery, according to the International Energy Agency. JPMorgan, however, noted that the region's crude exports are still running at 110 per cent of pre-war levels, with Iranian seaborne exports effectively at zero.",
+   "Analysts describe the current move as a geopolitical risk premium rather than a physical shortage. Tim Waterer of KCM Trade said the attacks \"appear to be adding to the geopolitical risk premium rather than causing material disruption to flows through the Strait of Hormuz\".",
+   "The market now faces two competing forces into the new week: further escalation in the Gulf, which would keep a premium in prices, and expectations of a supply surplus in 2027, which several analysts say could push crude back down once the immediate risk fades.",
+   "For import-dependent economies, including Egypt, a sustained Brent above $90 feeds into fuel import bills and eventually into domestic petroleum pricing, though the pass-through lags because local pricing committees use an earlier average rather than a single day's price."
+  ],
+  "sources": [
+   [
+    "The National",
+    "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+   ],
+   [
+    "The Business Times",
+    "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-set-weekly-gain-middle-east-tanker-attacks"
+   ],
+   [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html"
+   ]
+  ]
  },
  {
   "date_iso": "2026-12-19",
   "pub_iso": "2026-12-19T07:30:00+02:00",
   "mod_iso": "2026-12-19T07:30:00+02:00",
   "twin": null,
-  "rank": 0,
+  "rank": 1,
   "slug": "chinakuri-mine-dec19",
   "lang": "en",
   "cat": "World",
@@ -1996,7 +2111,7 @@
   "pub_iso": "2026-12-18T07:30:00+02:00",
   "mod_iso": "2026-12-18T07:30:00+02:00",
   "twin": null,
-  "rank": 1,
+  "rank": 2,
   "slug": "hormuz-tankers-dec18",
   "lang": "en",
   "cat": "World",
@@ -2037,7 +2152,7 @@
   "pub_iso": "2026-12-17T07:30:00+02:00",
   "mod_iso": "2026-12-17T07:30:00+02:00",
   "twin": null,
-  "rank": 2,
+  "rank": 3,
   "slug": "zaporizhzhia-strikes-dec17",
   "lang": "en",
   "cat": "World",
@@ -2097,7 +2212,7 @@
     "https://www.dnaindia.com/india/report-asansol-mine-blast-7-bodies-recovered-three-days-after-explosion-search-on-for-50-workers-3225568"
    ]
   ],
-  "rank": 3
+  "rank": 4
  },
  {
   "slug": "ukraine-ceasefires-dec15",
@@ -2132,7 +2247,7 @@
     "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc"
    ]
   ],
-  "rank": 4
+  "rank": 5
  },
  {
   "slug": "iran-yemen-week-dec14",
@@ -2168,7 +2283,7 @@
     "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
    ]
   ],
-  "rank": 5
+  "rank": 6
  },
  {
   "slug": "serbia-plant-blasts-dec13",
@@ -2200,7 +2315,7 @@
     "https://english.news.cn/20261213/9d1a32b53a924333880c23372e596fee/c.html"
    ]
   ],
-  "rank": 6
+  "rank": 7
  },
  {
   "slug": "oil-iran-shift-dec12",
@@ -2237,7 +2352,7 @@
     "https://www.bbc.com/news/articles/c3vg2qy2v857o"
    ]
   ],
-  "rank": 7
+  "rank": 8
  },
  {
   "slug": "us-inflation-nov-dec11",
@@ -2279,7 +2394,7 @@
     "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms"
    ]
   ],
-  "rank": 8
+  "rank": 9
  },
  {
   "slug": "anthropic-risk-update-dec11",
@@ -2312,7 +2427,7 @@
     "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
    ]
   ],
-  "rank": 9
+  "rank": 10
  },
  {
   "slug": "egypt-gold-usd-dec10-en",
@@ -2359,7 +2474,7 @@
     "https://www.elwatannews.com/news/details/8413759"
    ]
   ],
-  "rank": 10
+  "rank": 11
  },
  {
   "slug": "fed-rate-hike-dec10",
@@ -2394,7 +2509,7 @@
     "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
    ]
   ],
-  "rank": 11
+  "rank": 12
  },
  {
   "slug": "google-gemini-agent-dec10",
@@ -2429,7 +2544,7 @@
     "https://www.mt.co.kr/en/tech/2026/12/10/2026121009141074768"
    ]
   ],
-  "rank": 12
+  "rank": 13
  },
  {
   "slug": "openai-energy-water-dec10",
@@ -2464,7 +2579,7 @@
     "https://www.afp.com/en/openai-reveals-extent-chatgpts-water-electricity-consumption"
    ]
   ],
-  "rank": 13
+  "rank": 14
  },
  {
   "slug": "egypt-gold-usd-dec9-en",
@@ -2503,7 +2618,7 @@
     "https://www.youm7.com/story/2026/12/9/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/7647799"
    ]
   ],
-  "rank": 14
+  "rank": 15
  },
  {
   "slug": "anthropic-claude-restrictions",
@@ -2530,7 +2645,7 @@
     "https://www.bbc.com/news/articles/cmg46px4gee7o"
    ]
   ],
-  "rank": 15
+  "rank": 16
  },
  {
   "slug": "samsung-modexus-deal",
@@ -2557,7 +2672,7 @@
     "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
    ]
   ],
-  "rank": 16
+  "rank": 17
  },
  {
   "slug": "afd-state-premier",
@@ -2592,7 +2707,7 @@
     "https://english.news.cn/20261209/7fd457ac43a140d899eb1f65a0433fe7/c.html"
    ]
   ],
-  "rank": 17
+  "rank": 18
  },
  {
   "slug": "egypt-gold-usd-dec8-en",
@@ -2643,7 +2758,7 @@
     "https://www.maspero.eg/egyptian-press/2026/12/08/1012184/%D8%B5%D8%AD%D8%A7%D9%81%D8%A9-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%89-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%89"
    ]
   ],
-  "rank": 18
+  "rank": 19
  },
  {
   "slug": "ai-agent-context-consortium",
@@ -2678,7 +2793,7 @@
     "https://interoperable-context.org/en/letter"
    ]
   ],
-  "rank": 19
+  "rank": 20
  },
  {
   "slug": "samsung-dram-prices",
@@ -2704,7 +2819,7 @@
     "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/"
    ]
   ],
-  "rank": 20
+  "rank": 21
  },
  {
   "slug": "oil-below-90-hormuz",
@@ -2735,7 +2850,7 @@
     "https://www.cnbctv18.com/market/commodities/oil-updates-brent-crude-wti-slips-below-90-even-as-hostilities-continue-in-strait-of-hormuz-20050113.htm"
    ]
   ],
-  "rank": 21
+  "rank": 22
  },
  {
   "slug": "egypt-gold-usd-dec7-en",
@@ -2793,7 +2908,7 @@
     "https://www.cairomubasher.com/263241"
    ]
   ],
-  "rank": 22
+  "rank": 23
  },
  {
   "slug": "openai-poincare",
@@ -2823,7 +2938,7 @@
     "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
    ]
   ],
-  "rank": 23
+  "rank": 24
  },
  {
   "slug": "hormuz-fujairah-oil",
@@ -2865,7 +2980,7 @@
     "https://investinglive.com/commodities/iran-hits-the-gulf-s-oil-workaround-as-tankers-are-struck-at-fujairah-transfer-hub/"
    ]
   ],
-  "rank": 24
+  "rank": 25
  },
  {
   "slug": "eisenkot-government",
@@ -2903,7 +3018,7 @@
     "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
    ]
   ],
-  "rank": 25
+  "rank": 26
  },
  {
   "slug": "egypt-gold-usd-dec6-en",
@@ -2957,7 +3072,7 @@
     "https://www.almasryalyoum.com/news/details/4429985"
    ]
   ],
-  "rank": 26
+  "rank": 27
  },
  {
   "slug": "ai-crypto-weakness",
@@ -2983,7 +3098,7 @@
     "https://www.business-standard.com/technology/tech-news/openai-anthropic-s-ai-models-find-weaknesses-in-online-encryption-methods-126120600026_1.html"
    ]
   ],
-  "rank": 27
+  "rank": 28
  },
  {
   "slug": "youtube-ai-music",
@@ -3017,7 +3132,7 @@
     "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
    ]
   ],
-  "rank": 28
+  "rank": 29
  },
  {
   "slug": "egypt-fuel-shortage",
@@ -3055,7 +3170,7 @@
     "https://www.masrawy.com/news/news_regions/details/2026/12/5/3089391/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A3%D8%B3%D9%88%D8%A7%D9%86-%D8%AA%D9%83%D8%B4%D9%81-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%AA%D9%83%D8%AF%D8%B3-%D9%85%D8%AD%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%88%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AD%D9%84"
    ]
   ],
-  "rank": 29
+  "rank": 30
  },
  {
   "slug": "egypt-gold-usd-dec5-en",
@@ -3097,7 +3212,7 @@
     "https://www.youm7.com/story/2026/12/5/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-54-20-%D8%AC%D9%86%D9%8A%D9%87-%D8%A3%D8%B9%D9%84%D9%89-%D8%B3%D8%B9%D8%B1-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%8853-87/7642698"
    ]
   ],
-  "rank": 30
+  "rank": 31
  },
  {
   "slug": "minimax-m4",
@@ -3123,7 +3238,7 @@
     "https://www.minimax.io/blog/m4"
    ]
   ],
-  "rank": 31
+  "rank": 32
  },
  {
   "slug": "nvidia-filing-delay",
@@ -3161,7 +3276,7 @@
     "https://news.rthk.hk/rthk/en/component/k2/1880383-20261205.htm"
    ]
   ],
-  "rank": 32
+  "rank": 33
  },
  {
   "slug": "egypt-gas-2027",
@@ -3203,7 +3318,7 @@
     "https://www.akm.ru/eng/news/eni-ceo-k-descalzi-held-talks-with-the-president-of-egypt/"
    ]
   ],
-  "rank": 33
+  "rank": 34
  },
  {
   "slug": "egypt-gold-usd-dec4-en",
@@ -3241,7 +3356,7 @@
     "https://www.youm7.com/story/2026/12/4/%D8%A8%D9%83%D9%85-%D9%81%D9%89-%D8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%b3%d8%b9%d8%b1-%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d8%a7%d9%84%d8%ac%d9%86%d9%8a%d9%87-%d9%81%d9%89-%d8%a8%d9%86%d9%88%d9%83-%d9%85%d8%b5%d8%b1/7642040"
    ]
   ],
-  "rank": 34
+  "rank": 35
  },
  {
   "slug": "qwen4-open",
@@ -3275,7 +3390,7 @@
     "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
    ]
   ],
-  "rank": 35
+  "rank": 36
  },
  {
   "slug": "openai-revenue-nvda",
@@ -3305,7 +3420,7 @@
     "https://brusselspost.com/zmvnzm-nvidia-puts-100-billion-openai-investment-plan-on-hold-while-keeping-door-open-to-major-funding-round"
    ]
   ],
-  "rank": 36
+  "rank": 37
  },
  {
   "slug": "saudi-deposit-egypt",
@@ -3343,7 +3458,7 @@
     "https://www.masrawy.com/news/news-banking/details/2026/12/3/3088406/"
    ]
   ],
-  "rank": 37
+  "rank": 38
  },
  {
   "slug": "egypt-gold-usd-dec3-en",
@@ -3373,7 +3488,7 @@
     "https://www.mwatan.news/1042823"
    ]
   ],
-  "rank": 38
+  "rank": 39
  },
  {
   "slug": "anthropic-opus-55",
@@ -3402,7 +3517,7 @@
     "https://lumofyi.com/en/daily/2026-12-03/"
    ]
   ],
-  "rank": 39
+  "rank": 40
  },
  {
   "slug": "gemini4-live",
@@ -3430,7 +3545,7 @@
     "https://lumofyi.com/en/daily/2026-12-03/"
    ]
   ],
-  "rank": 40
+  "rank": 41
  },
  {
   "slug": "buffett-obit",
@@ -3459,7 +3574,7 @@
     "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
    ]
   ],
-  "rank": 41
+  "rank": 42
  },
  {
   "slug": "amazon-ergo",
@@ -3489,7 +3604,7 @@
     "https://tldr.tech/tech/2026-12-02"
    ]
   ],
-  "rank": 42
+  "rank": 43
  },
  {
   "slug": "egypt-gold-usd-en",
@@ -3523,7 +3638,7 @@
     "https://www.nilefm.com/news/article/14291/exchange-rates-us-dollar-euro-and-british-pound-today-on-2-december-2026"
    ]
   ],
-  "rank": 43
+  "rank": 44
  },
  {
   "slug": "hormuz-iran-en",
@@ -3553,7 +3668,7 @@
     "https://www.thenationalnews.com/news/mena/2026/12/02/live-iran-war-saudi-arabia-houthis/"
    ]
   ],
-  "rank": 44
+  "rank": 45
  },
  {
   "slug": "huang-congress",
@@ -3583,6 +3698,6 @@
     "https://www.techmeme.com/261202/h0000"
    ]
   ],
-  "rank": 45
+  "rank": 46
  }
 ]

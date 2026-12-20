@@ -50,3 +50,8 @@ Earlier entries (3–16 Dec) were lost with the workspace reset; the published s
 - Commits: 75aebe5 (meta + sitemap/robots removal), a7372e1 (404 + stub), 8acda9b (404 fix).
 - Live verification at 17:14: ar/index.html, en/index.html and ar/gold-dollar-dec19.html all serve `content="noindex, follow"`; /news/sitemap.xml and /news/sitemap-test.xml return 404; /news/robots.txt has no Sitemap line; the /news/ stub carries noindex.
 - Traffic cost at the time of the change: GSC showed 0 clicks and 12 impressions over 28 days for the property, 12 pages indexed, and GA4 had 18 users over 7 days including my own test visits — so hiding the section costs essentially nothing today.
+
+## 20 Dec 2026 — daily run (noindex mode)
+- Published 3 (commit 4f6836a): ar/gold-dollar-dec20 (21k -10 to 5,800 sell / 5,760 buy; USD 54.10/54.20 unchanged for a fourth day; spot reference is Friday's close $3,657.88; parity 5,568 vs market 5,800 = +232, 4.2%), ar/chinakuri-mine-dec20 (35 bodies retrieved, 7 still missing, day 8, rescuers reached the deepest point, former MD Abodh Thakur arrested, police seeking director Alok Agarwal and labour supplier Wajid Ali), en/hormuz-week-ahead-dec20 (Brent $90.01, ~5.5% weekly gain, 8 tankers in 24h, IEA: global supply -2.3 mb/d in November).
+- Live verification: 3/3 return 200 with the noindex meta, the GA tag and 9 <p> blocks. sitemap.xml still 404 (intentional). No IndexNow while noindexed.
+- GA4: 37 active users, 46 views, 149 events over the last 7 days (up from 18/18/67 the day before). Per-day split still blocked by the GA4 email-preferences modal; the account had to be signed in again in the browser (password from the vault, no 2FA).
