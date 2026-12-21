@@ -58,3 +58,8 @@ Earlier entries (3–16 Dec) were lost with the workspace reset; the published s
 
 ## 20 Dec 2026, 12:06 — noindex decision reconfirmed
 - Main asked at 12:05 to restore sitemap.xml + the robots Sitemap line, reading the 404 as a fault. Flagged that the removal was his own 19 Dec instruction for the AdSense review; he confirmed: option (a) stands — noindex and no sitemap until the tools-site AdSense application is decided, then indexing reopens. No changes made.
+
+## 21 Dec 2026 — daily run (noindex mode)
+- Published 3 (commit 007ad5d): ar/gold-dollar-dec21 (21k -10 to 5,790 sell / 5,750 buy; USD -7 piasters to 54.03/54.13 after three flat days; spot +0.6% to 3,677.09 then faded to ~3,665; PCE due this week; parity 5,590 vs market 5,790 = +200, 3.6%), ar/oil-houthi-dec21 (Brent $90.50 +0.53%, WTI $81.19; first weekly gain in three weeks at +6%; Houthi strikes on Saudi energy sites, Hormuz departures volatile), en/malaysia-bn-dec21 (BN quits Anwar's unity government, Zahid and all BN ministers resign, early-election risk).
+- Live: 3/3 return 200 with the noindex meta, GA tag and 9 <p> blocks. No sitemap, no IndexNow (intentional, per the 20 Dec reconfirmation).
+- GA4 last 7 days: 37 users, 48 views, 155 events (20 Dec added ~2 views and 6 events; no new users). With noindex in place and no promotion, expect this to stay flat.
