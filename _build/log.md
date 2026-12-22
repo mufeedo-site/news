@@ -63,3 +63,8 @@ Earlier entries (3–16 Dec) were lost with the workspace reset; the published s
 - Published 3 (commit 007ad5d): ar/gold-dollar-dec21 (21k -10 to 5,790 sell / 5,750 buy; USD -7 piasters to 54.03/54.13 after three flat days; spot +0.6% to 3,677.09 then faded to ~3,665; PCE due this week; parity 5,590 vs market 5,790 = +200, 3.6%), ar/oil-houthi-dec21 (Brent $90.50 +0.53%, WTI $81.19; first weekly gain in three weeks at +6%; Houthi strikes on Saudi energy sites, Hormuz departures volatile), en/malaysia-bn-dec21 (BN quits Anwar's unity government, Zahid and all BN ministers resign, early-election risk).
 - Live: 3/3 return 200 with the noindex meta, GA tag and 9 <p> blocks. No sitemap, no IndexNow (intentional, per the 20 Dec reconfirmation).
 - GA4 last 7 days: 37 users, 48 views, 155 events (20 Dec added ~2 views and 6 events; no new users). With noindex in place and no promotion, expect this to stay flat.
+
+## 22 Dec 2026 — daily run (noindex mode)
+- Published 3 (commit 2dccb8e): ar/gold-dollar-dec22 (21k -55 to 5,735 sell / 5,695 buy; USD -16 piasters to 53.87/53.97, the pound's strongest since 9 Dec; spot -0.1% to 3,614.83, lowest since 2 Dec, 10y yield above 5%, 85% January hike odds, gold down >16% YTD = biggest annual fall since 2013; parity 5,478 vs market 5,735 = +257, 4.7%), ar/ukraine-bridge-dec22 (Russia says it hit a bridge in Zaporizhzhia plus a cargo ship at Chornomorsk; Ukraine claims 100 sq km retaken in Donbas), en/nkorea-nuclear-dec22 (Kim: "additional decisive measures" on the nuclear posture, 2027 goals, Japan's Hokkaido missile deployment).
+- Live: 3/3 return 200 with the noindex meta and the GA tag (8-9 <p> blocks). No sitemap, no IndexNow.
+- GA4 last 7 days: 40 users, 52 views, 168 events (up from 37/48/155).
